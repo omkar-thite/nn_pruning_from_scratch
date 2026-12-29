@@ -17,5 +17,5 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "notebook>=7.6.0",
+    "notebook>=7.6.3",
 ]
